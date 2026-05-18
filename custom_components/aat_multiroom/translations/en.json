@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AAT Multiroom Amplifier",
+        "description": "Enter the IP address and UDP port of your AAT PMR amplifier. The model and number of zones will be detected automatically.",
+        "data": {
+          "host": "IP address",
+          "port": "UDP port",
+          "name": "Friendly name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the amplifier. Check IP, port, and that the device is on the network."
+    },
+    "abort": {
+      "already_configured": "This amplifier is already configured."
+    }
+  },
+  "options": {
+    "abort": {
+      "cannot_load_options": "Could not load current options. Please reload the integration and try again."
+    },
+    "step": {
+      "init": {
+        "title": "AAT Multiroom Settings",
+        "menu_options": {
+          "zones": "Rename zones",
+          "inputs": "Rename inputs",
+          "groups": "Define volume groups",
+          "polling": "Polling interval",
+          "behavior": "Entity behaviour",
+          "save": "Save and reload"
+        }
+      },
+      "zones": {
+        "title": "Rename zones",
+        "description": "Give each zone a friendly name."
+      },
+      "inputs": {
+        "title": "Rename inputs",
+        "description": "Give each input a friendly name (e.g. TV, Chromecast, HDMI ARC 1...)."
+      },
+      "groups": {
+        "title": "Volume groups",
+        "description": "{info}",
+        "data": {
+          "grupos": "Group definitions"
+        }
+      },
+      "polling": {
+        "title": "Polling interval",
+        "description": "How often (seconds) to refresh state via GETALL. Lower = snappier, higher = less network traffic.",
+        "data": {
+          "scan_interval": "Polling interval (s)"
+        }
+      },
+      "behavior": {
+        "title": "Entity behaviour",
+        "description": "{info}",
+        "data": {
+          "disable_mute": "Disable mute on entities",
+          "clean_zones_on_poweroff": "Clear zones when powering off"
+        }
+      },
+      "save": {
+        "title": "Save settings",
+        "description": "Settings will be applied and the integration reloaded."
+      }
+    }
+  },
+  "services": {
+    "mute_toggle": {
+      "name": "Toggle mute",
+      "description": "Flip the mute state of a zone or volume group. Ignored when 'Disable mute on entities' is on."
+    }
+  }
+}

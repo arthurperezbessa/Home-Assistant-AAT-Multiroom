@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Amplificador AAT Multiroom",
+        "description": "Informe o endereço IP e a porta UDP do seu amplificador AAT PMR. O modelo e o número de zonas serão detectados automaticamente.",
+        "data": {
+          "host": "Endereço IP",
+          "port": "Porta UDP",
+          "name": "Nome amigável"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Não foi possível conectar ao amplificador. Verifique IP, porta e se o aparelho está na rede."
+    },
+    "abort": {
+      "already_configured": "Este amplificador já está configurado."
+    }
+  },
+  "options": {
+    "abort": {
+      "cannot_load_options": "Não foi possível carregar as opções atuais. Recarregue a integração e tente novamente."
+    },
+    "step": {
+      "init": {
+        "title": "Configurações do AAT Multiroom",
+        "menu_options": {
+          "zones": "Renomear zonas",
+          "inputs": "Renomear entradas",
+          "groups": "Definir grupos de volume",
+          "polling": "Intervalo de atualização",
+          "behavior": "Comportamento das entidades",
+          "save": "Salvar e recarregar"
+        }
+      },
+      "zones": {
+        "title": "Renomear zonas",
+        "description": "Dê um nome amigável a cada zona (ex.: Sala, Cozinha, Área Gourmet)."
+      },
+      "inputs": {
+        "title": "Renomear entradas",
+        "description": "Dê um nome amigável para cada entrada (ex.: TV, Streamer WBT-1, HDMI ARC 1...)."
+      },
+      "groups": {
+        "title": "Grupos de volume",
+        "description": "{info}",
+        "data": {
+          "grupos": "Definições dos grupos"
+        }
+      },
+      "polling": {
+        "title": "Intervalo de atualização",
+        "description": "Frequência (segundos) com que o estado é atualizado pelo GETALL. Menor = mais responsivo, maior = menos tráfego.",
+        "data": {
+          "scan_interval": "Intervalo (s)"
+        }
+      },
+      "behavior": {
+        "title": "Comportamento das entidades",
+        "description": "{info}",
+        "data": {
+          "disable_mute": "Desabilitar mudo nas entidades",
+          "clean_zones_on_poweroff": "Limpar zonas ao desligar o aparelho"
+        }
+      },
+      "save": {
+        "title": "Salvar configurações",
+        "description": "As configurações serão aplicadas e a integração recarregada."
+      }
+    }
+  },
+  "services": {
+    "mute_toggle": {
+      "name": "Alternar mudo",
+      "description": "Inverte o estado de mudo de uma zona ou grupo de volume. Quando a opção 'Desabilitar mudo nas entidades' está ativa, este serviço é ignorado."
+    }
+  }
+}

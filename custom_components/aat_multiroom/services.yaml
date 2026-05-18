@@ -1,0 +1,10 @@
+mute_toggle:
+  name: Toggle mute
+  description: >-
+    Toggle the mute state of a zone or volume group. Unlike the built-in
+    media_player.volume_mute, this service requires no parameters — it just
+    flips the current state.
+  target:
+    entity:
+      integration: aat_multiroom
+      domain: media_player
